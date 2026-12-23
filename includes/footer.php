@@ -1,0 +1,2 @@
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="index.php"><span class="brand-icon">▶</span> RedGo</a><p>Convert only media you own or are authorized to use. YouTube is a trademark of Google LLC.</p></div></footer>
+<script src="assets/app.js"></script></body></html>
